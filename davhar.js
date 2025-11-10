@@ -19,6 +19,7 @@
 //   }
 // }
 // console.log(array);
+
 // 2.Массив дахь давтагдсан тоонуудыг олж, тус бүрийн хэдэн удаа гарч ирсэн болохыг тооц. Жишээ: [1,2,2,3,3,3] → {2:2, 3:3}
 
 // const arr = [1, 2, 2, 3, 3, 3];
@@ -77,22 +78,126 @@
 // **
 // ***
 // ****
-const n = 4;
-for (let i = 1; i <= n; i++) {
-  for (let j = 1; j <= i; j++) {}
-}
+// let n = 20;
+
+// for (let i = 1; i <= n; i++) {
+//   let line = "";
+
+//   for (let j = 1; j <= n; j++) {
+//     for (let k = 1; k <= 1; k++) {
+//       for (let m = 1; m <= 1; m++) {
+//         if (j <= i) {
+//           line += "* ";
+//         }
+//       }
+//     }
+//   }
+
+//   console.log(line);
+// }
+// for (let i = 1; i <= 4; i++) {
+//   let line = "";
+//   for (let j = 1; i <= 4; i++) {
+//     line += "*";
+//     console.log(line);
+//   }
+// }
 
 // 5.Хоёр үг нь ижил үсгийн бүрдэлтэй (анаграмм) эсэхийг шалга. Жишээ: "listen" ба "silent" → true
+// let word1 = "listen";
+// let word2 = "silent";
+// if (word1.length !== word2.length) {
+//   console.log(false);
+// } else {
+//   let num1 = word1.split("");
+//   let num2 = word2.split("");
+//   let anagram = true;
+
+//   for (let i = 0; i < num1.length; i++) {
+//     let found = false;
+//     for (let j = 0; j < num2.length; j++) {
+//       if (num1[i] === num2[j]) {
+//         num2[j] = null;
+//         found = true;
+//         break;
+//       }
+//     }
+//     if (!found) {
+//       anagram = false;
+//       break;
+//     }
+//   }
+//   console.log(anagram);
+// }
 
 // 6.Массив доторх хоёр элементийн нийлбэр нь өгөгдсөн target тоотой тэнцүү хосуудыг ол.
+// let arr = [2, 4, 3, 5, 7, 8];
+// let target = 8;
+
+// let pairs = [];
+// for (let i = 0; i < arr.length; i++) {
+//   for (let j = i + 1; j < arr.length; j++) {
+//     if (arr[i] + arr[j] === target) {
+//       pairs.push([arr[i], arr[j]]);
+//     }
+//   }
+// }
+// console.log(pairs);
 
 // 7.Mассивыг өсөхөөр эрэмбэл Жишээ: [5,2,8,1] → [1,2,5,8]
+// let num = [5, 2, 8, 1];
+
+// for (let i = 0; i < num.length; i++) {
+//   for (let j = i + 1; j < num.length; j++) {
+//     if (num[i] > num[j]) {
+//       let temp = num[i];
+//       num[i] = num[j];
+//       num[j] = temp;
+//     }
+//   }
+// }
+// console.log(num);
 
 // 8.Массив дахь хоёр тооны ялгавар k-тай тэнцүү хосуудыг тоол. Жишээ: [1,5,3,4,2], k=2 → 3
+// let arr = [1, 5, 3, 4, 2];
+// let k = 2;
 
-// 9.1-ээс 10 хүртэлх үржвэрийн хүснэгт хэвлэ.
+// let pairs = [];
+// for (let i = 0; i < arr.length; i++) {
+//   for (let j = i + 1; j < arr.length; j++) {
+//     if (arr[i] - arr[j] === k) {
+//       pairs.push([arr[i], arr[j]]);
+//     }
+//   }
+// }
+// console.log(pairs);
+
+// 9. 1-ээс 10 хүртэлх үржвэрийн хүснэгт хэвлэ.
+
+// for (let i = 0; i <= 10; i++) {
+//   let row = "";
+//   for (let j = 1; j <= 10; j++) {
+
+//   }
+// }
 
 // 10.Өгөгдсөн string доторх давтагдсан үсгүүдийг ол. Жишээ: "programming" → ['r','g','m']
+// let str = "programming";
+// let duplicates = [];
+
+// for (let i = 0; i < str.length; i++) {
+//   let found = false;
+//   for (let j = i + 1; j < str.length; j++) {
+//     if (str[i] === str[j]) {
+//       found = true;
+//       break;
+//     }
+//   }
+//   if (found && !duplicates.includes(str[i])) {
+//     duplicates.push(str[i]);
+//   }
+// }
+// console.log(duplicates);
 
 // 11.Set ашиглалгүйгээр массив доторх давхардсан элементүүдийг арилгах. Жишээ: [1,2,2,3,4,4,5] → [1,2,3,4,5]
 
@@ -103,3 +208,9 @@ for (let i = 1; i <= n; i++) {
 // 14.Хоёр массивын бүх элементүүдийн нийлбэрийг 2D массив хэлбэрээр гарга. Жишээ: [1,2] ба [3,4] → [[4,5],[5,6]]
 
 // 15.Хоёр string-ийн адилхан үсэг хэдэн ширхэг байгаа болохыг тооц. Жишээ: "apple", "peach" → 3 (p, e, a)
+
+// for (let i = 0; i < 3; i++) {
+//   for (let j = 0; j < 2; j++) {
+//     console.log(`i = ${i}, j = ${j}`);
+//   }
+// }
