@@ -356,3 +356,451 @@
 //   }
 // };
 // console.log(carnumber(1116));
+
+// bodlogo
+
+//1. const text = "JavaScript"; svvliin characteriin indexiig ol.
+// const LastIndex = (text) => {
+//   const textlength = text.length - 1;
+//   console.log(textlength);
+
+//   const result = text.indexOf(textlength);
+//   return result;
+// };
+// const hariu = LastIndex("JavaScript");
+// console.log(hariu);
+//2. const letter = "A"; ascii table deerh codiig ol.
+// const text = (a) => {
+//   const code = a.charCodeAt(0);
+//   return code;
+// };
+// console.log(text("A"));
+
+//3. const str = "JavaScript"; Script gedeg vgiig salgaj aw
+
+// const text = (a) => {
+//   const separate = a.slice(4, 10);
+//   return separate;
+// };
+// console.log(text("JavaScript"));
+
+//4. const sentence = "I like cats"; cats gdeg ugiig dogs oor solino uu.
+// const text = (a) => {
+//   const replace = a.replace("cats", "dogs");
+//   return replace;
+// };
+// console.log(text("I like cats"));
+
+//5. const msg = "wow wow wow"; wow gdeg ugiig haha bolgoj solino uu.
+// const text = (a) => {
+//   const replace = a.replaceAll("wow", "haha");
+//   return replace;
+// };
+// console.log(text("wow wow wow"));
+
+//6. const sentence = "apple,banana,orange"; , aar ni salgana uu.
+// const sentence = (a) => {
+//   const separate = a.split(",");
+//   return separate;
+// };
+// console.log(sentence("apple,banana,orange"));
+
+//7. const email = "sumiya@gmail.com"; email esehiig shalga.
+// const email = (a) => {
+//   const mail = a.includes("@");
+//   return mail, "email mun";
+// };
+// console.log(email("sumiya@gmail.com"));
+
+//8. const laugh = "haha"; 5 udaa dawtaj shine string uusge.
+// const text = (a) => {
+//   const repeat = a.repeat(5);
+//   return repeat;
+// };
+// console.log(text("haha "));
+
+//9. const msg = "apple ++++ banana  ++++apple"; msg ees  "apple banana apple" gsen string vvsge.
+// const text = (a) => {
+//   const newString = a.replaceAll("+", "");
+//   return newString;
+// };
+// console.log(text("apple ++++ banana  ++++apple"));
+
+//10. const text = "javascript"; ehnii usgiin UpperCase bolgo.
+// const text = (a) => {
+//   const captalized = a.charAt(0).toUpperCase() + a.slice(1);
+//   return captalized;
+// };
+// console.log(text("javascript"));
+
+// 1. "Javascript is fun" дотор "fun" үгийн байршлын index-г ол.
+// const text = (a) => {
+//   const index = a.indexOf("fun");
+//   return index;
+// };
+// console.log(text("Javascript is fun"));
+
+// 2. "a,b,c,d" → бүх , ийг  - тэмдэгтээр солино
+// const letters = (a) => {
+//   const replace = a.replaceAll(",", "$");
+//   return replace;
+// };
+// console.log(letters("a,b,c,d"));
+// 3. JavaScript хэдэн гийгүүлэгч хэдэн эгшиг байгааг тоол.
+// const sentence = (a) => {
+//   let count = 0;
+//   let count2 = 0;
+//   const include = "aeiouAEIOU";
+//   for (let i = 0; i < a.length; i++) {
+//     if (include.includes(a[i])) {
+//       count++;
+//     } else {
+//       count2++;
+//     }
+//   }
+//   return { count, count2 };
+// };
+// console.log(sentence("JavaScript"));
+
+// 4. "1234567890" сүүлийн 4 оос бусад тоог нь * оор орлуул
+// const numbers = (a) => {
+//   const num = a.slice(-4);
+//   const star = "*".repeat(a.length - 4);
+//   const num1 = star + num;
+//   return num1;
+// };
+// console.log(numbers("1234567890"));
+
+// 5. Өгүүлбэр доторх хамгийн урт үгийг ол. Example "I love JavaScript programming" → "programming"
+// const longExample = (a) => {
+//   const long = a.split(" ");
+//   let length = long[0];
+//   if (long[1].length > length.length) {
+//     length = long[1];
+//   }
+//   if (long[2].length > length.length) {
+//     length = long[2];
+//   }
+//   if (long[3].length > length.length) {
+//     length = long[3];
+//   }
+//   return { length1, length2, length3, length4, long, length };
+//   return length;
+// };
+// console.log(longExample("I love JavaScript programming"));
+
+// 1
+
+// 1. Өөрийн дуртай 5 жимсний жагсаалт үүсгээд, хамгийн эхний болон хамгийн сүүлийн жимсийг хэвлэ.
+// const fruits = ["banana", "orange", "watermelon", "strawberry", "mango"];
+
+// const arr = fruits[0];
+// const arr1 = fruits[fruits.length - 1];
+// console.log(arr, arr1);
+
+// 2. ['apple', 'banana'] массивын төгсгөлд 'mango' нэм.
+
+// const fruits = ["apple", "banana"];
+// fruits.push("mango");
+// console.log(fruits);
+
+// 3. [1, 2, 3, 4] массиваас сүүлийн элементийг pop() ашиглан устга.
+// const numbers = [1, 2, 3, 4];
+// const arr = numbers.pop();
+// console.log(numbers);
+
+// 4. [10, 20, 30] массивын эхэнд 5 нэм.
+// const numbers = [10, 20, 30];
+// const arr = numbers.unshift(5);
+// console.log(numbers);
+
+// 5. [100, 200, 300] массиваас эхний элементийг shift() ашиглан устга.
+// const numbers = [100, 200, 300];
+// const arr = numbers.shift(0);
+// console.log(numbers);
+
+// 6. [1, 2, 3] ба [4, 5, 6] массивуудыг нэгтгэж шинэ массив үүсгэ.
+// const num1 = [1, 2, 3];
+// const num2 = [4, 5, 6];
+
+// const arr = num1.concat(num2);
+// console.log(arr);
+
+// 7. ['apple', 'banana', 'orange'] массив дотор 'banana' байгаа эсэхийг шалга.
+
+// const fruits = ["apple", "banana", "orange"];
+
+// const arr = fruits.includes("banana");
+
+// console.log(arr);
+
+// 8. ['cat', 'dog', 'bird'] массив дотор 'dog' хэддэх индекст байгааг ол.
+// const names = ["cat", "dog", "bird"];
+
+// const arr = names.indexOf("dog");
+// console.log(arr);
+
+// 9. ['I', 'love', 'JavaScript'] массивыг join() ашиглан нэг мөр болгон холбож хэвлэ.
+// const arr = ["I", "love", "JavaScript"];
+// const num = arr.join(" ");
+// console.log(num);
+
+// 10. [10, 20, 30, 40, 50] массиваас эхний 3 элементийг slice() ашиглан аваад шинэ массив үүсгэ.
+// a
+
+// 11. [1, 2, 3, 4] массиваас хоёр дахь элементийг splice() ашиглан устга.
+// const numbers = [1, 2, 3, 4];
+// const arr = numbers.splice(1, 1);
+// console.log(numbers);
+
+// 12. [1, 2, 3, 4] массивыг reverse() ашиглан урвуугаар эргүүл.
+// const numbers = [1, 2, 3, 4];
+// const arr = numbers.reverse();
+// console.log(arr);
+
+// 13. ['banana', 'apple', 'cherry'] массивыг sort() ашиглан үсгийн дарааллаар эрэмбэл.
+// const words = ["banana", "apple", "cherry"];
+
+// const arr = words.sort();
+// console.log(arr);
+// 14. Өгөгдсөн хувьсагч массив мөн эсэхийг Array.isArray() ашиглан шалга.
+// const arr = [1, 5, 4];
+// const arr1 = Array.isArray(arr);
+// console.log(arr1);
+
+// 15. ['red', 'blue', 'green'] массивын нийт уртыг хэвлэ.
+// const colors = ["red", "blue", "green"];
+
+// console.log(colors.length);
+
+// 16. [10, 20, 30] массивын дундах элемент (20)-ийг 25 болгож солино уу.
+// const numbers = [10, 20, 30];
+
+// const arr = numbers.splice(1, 1, 25);
+
+// console.log(numbers);
+
+// 17. ['HTML', 'CSS'] ба ['JavaScript', 'React'] массивуудыг нэгтгээд нийт хэдэн элементтэй болохыг хэвлэ.
+// const arr1 = ["HTML", "CSS"];
+// const arr2 = ["JavaScript", "React"];
+
+// const arr3 = arr1.concat(arr2);
+
+// console.log(arr3.length);
+
+// 18. [1, 2, 3, 4, 5] массиваас сүүлийн 2 элементийг splice() ашиглан устга.
+// const numbers = [1, 2, 3, 4, 5];
+// const arr = numbers.splice(3, 4);
+// console.log(numbers);
+
+// 19. [5, 10, 15, 20] массиваас гурав дахь элементийг splice() ашиглан хас.
+
+// const numbers = [5, 10, 15, 20];
+
+// const arr = numbers.splice(2, 1);
+// console.log(numbers);
+
+// 20. [100, 200, 300] массиваас 200 байгаа эсэхийг шалгаад, байвал “байна”, байхгүй бол “байхгүй” гэж хэвлэ.
+// const numbers = [100, 200, 300];
+
+// if (numbers.includes(200)) {
+//   console.log("baina");
+// } else {
+//   console.log("baihgui");
+// }
+
+// 2
+
+// 1. Хүний нэр, нас, хот гэсэн 3 properties объект үүсгэ.
+
+// const person = [
+//   {
+//     "Хүний нэр": "baldan",
+//     нас: 22,
+//     хот: "Улаанбаатар",
+//   },
+// ];
+// console.log(person);
+
+// 2. Объект дотор байгаа name шинж чанарын утгыг хэвлэ.
+// const person = [
+//   {
+//     name: "bold",
+//     age: 22,
+//   },
+// ];
+// console.log(person[0].name);
+
+// // 3. person.age утгыг шинэчлээд 30 болго.
+
+// const person = [
+//   {
+//     name: "bold",
+//     age: 22,
+//   },
+// ];
+// const newObject = (person[0].age = 30);
+// console.log(person);
+// const person = {
+//   name: "Bold",
+//   age: 22,
+// };
+// const newObject = (person.age = 30);
+// console.log(person);
+
+// 4. person объектод шинэ job шинж чанар нэмээд 'developer' гэж оноо.
+
+// const person = {
+//   name: "bold",
+//   age: 22,
+// };
+// const num = Object.assign({ job: "developer" }, person);
+// console.log(num);
+
+// 5. delete ашиглан person объектын city propertyg устга.
+// const information = {
+//   name: "Bat",
+//   age: 33,
+//   city: "Ulaanbaatar",
+// };
+// delete information.city;
+// console.log(information);
+
+// 6. Хоёр объект (user1, user2)-ийг Object.assign() ашиглан нэгтгэ.
+
+// const person1 = {
+//   name: "asd",
+//   age: 32,
+// };
+// const person2 = {
+//   name: "dsa",
+//   age: 23,
+// };
+// const arr = Object.assign({ person1, person2 });
+// console.log(arr);
+
+// 7. Object.keys() ашиглан объектын бүх түлхүүрүүдийг массив болгон ав.
+
+// const person = {
+//   name: "dsa",
+//   age: 23,
+// };
+// console.log(Object.keys(person));
+
+// 8. Object.values() ашиглан бүх утгуудыг массив болгон ав.
+
+// const person = {
+//   name: "dsa",
+//   age: 23,
+// };
+// console.log(Object.values(person));
+
+// 9. Object.entries() ашиглан түлхүүр-утгын хосуудыг массив болгон ав.
+
+// const person = {
+//   name: "dsa",
+//   age: 23,
+// };
+// console.log(Object.entries(person));
+
+// 11. Объект дотор тодорхой түлхүүр ("email") байгаа эсэхийг 'email' in user хэлбэрээр шалга.
+// const person = {
+//   name: "dsa",
+//   age: 23,
+//   email: "asdf@gmail.com",
+// };
+// if ("email" in person) {
+//   console.log("email baina");
+// } else {
+//   console.log("email baihgui ");
+// }
+// 12. for...in давталт ашиглан объектын бүх түлхүүр болон утгуудыг хэвлэ.
+// const person = {
+//   name: "asdasd",
+//   age: 444,
+//   address: "mars",
+// };
+// for (let key in person) {
+//   console.log(key + ": " + person[key]);
+// }
+// 13. Object.freeze() ашиглан объектын утгыг өөрчлөх боломжгүй болгож оролдоод турш.
+// const person = {
+//   name: "asdasd",
+//   age: 444,
+//   address: "mars",
+// };
+// console.log(person);
+
+// const freezed = Object.freeze(person);
+// freezed.name = "sdfgsfdgdf";
+// console.log(freezed);
+
+// 14. Хоёр объектын утгуудыг spread (...) ашиглан нэг шинэ объект үүсгэ.
+
+// const person1 = {
+//   name1: "asd",
+//   age1: 32,
+// };
+// const person2 = {
+//   name2: "dsa",
+//   age2: 23,
+// };
+// const combined = { ...person1, ...person2 };
+// console.log(combined);
+
+// 15. Хоосон объект үүсгээд дараалан өөрийн хүссэн 3 properties g  нэм.
+
+// const empty = {};
+
+// const arr = Object.assign(
+//   { name: "ararara", age: 43, address: "darkhan" },
+//   empty
+// );
+// console.log(arr);
+
+// const empty = {};
+
+// empty.name = "asd";
+// empty.age = 12;
+// empty.address = "asdf";
+// console.log(empty);
+
+// 16. Нэг объектын тодорхой утгыг өөр объект руу хуулах (clone) үйлдэл хийгээрэй.
+// const person1 = {
+//   name1: "asd",
+//   age1: 32,
+// };
+// const cloned = person1;
+
+// console.log(cloned, person1);
+
+// 17. Объектын бүх түлхүүрийг length-ээр тоол.
+// const person1 = {
+//   name1: "asd",
+//   age1: 32,
+// };
+// console.log(Object.keys(person1).length);
+
+// 18. Object.hasOwnProperty() ашиглан user объектод password байгаа эсэхийг шалга.
+// const person1 = {
+//   name1: "asd",
+//   age1: 32,
+//   password: "123",
+// };
+// console.log(person1.hasOwnProperty("password"));
+
+// 19. JSON.stringify() ашиглан объектоо string болгон хөрвүүл.
+// const person1 = {
+//   name1: "asd",
+//   age1: 32,
+// };
+// console.log(JSON.stringify(person1));
+
+// 20. JSON.parse() ашиглан string-ийг буцааж объект болгож хөрвүүл
+// const person1 = {
+//   name1: "asd",
+//   age1: 32,
+// };
+
+// const arr = JSON.stringify(person1);
+// console.log(JSON.parse(arr));

@@ -200,8 +200,40 @@
 // console.log(duplicates);
 
 // 11.Set ашиглалгүйгээр массив доторх давхардсан элементүүдийг арилгах. Жишээ: [1,2,2,3,4,4,5] → [1,2,3,4,5]
+// let str = "[1,2,2,3,4,4,5]";
+// let duplicates = [];
 
+// for (let i = 0; i < str.length; i++) {
+//   let found = true;
+//   for (let j = i + 1; j < str.length; j++) {
+//     if (str[i] === str[j]) {
+//       found = false;
+//       break;
+//     }
+//   }
+//   if (found && !duplicates.includes(str[i])) {
+//     duplicates.push(str[i]);
+//   }
+// }
+// console.log(duplicates);
 // 12.Хоёр ангийн оюутнуудын дүнг харьцуулж, аль нь өндөр оноотойг илэрхийл. Жишээ: classA=[80,90,70], classB=[85,85,75] → [B,A,B]
+// let classA = [80, 90, 70];
+// let classB = [85, 85, 75];
+
+// const result = [];
+
+// for (let i = 0; i < classA.length; i++) {
+//   for (let j = 0; j < 1; j++) {
+//     if (classA[i] > classB[i]) {
+//       result.push("A");
+//     } else if (classA[i] < classB[i]) {
+//       result.push("B");
+//     } else {
+//       result.push("equal");
+//     }
+//   }
+// }
+// console.log(result);
 
 // 13.Хоёр string-ийг double loop ашиглан substring эсэхийг шалга (includes ашиглахгүй). Жишээ: "hello world", "world" → true
 

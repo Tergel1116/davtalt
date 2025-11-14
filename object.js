@@ -525,8 +525,37 @@
 //   { title: "Сав", price: 800, sold: 5, category: "Metal" },
 //   { title: "Савх", price: 600, sold: 12, category: "Plastic" },
 // ];
+
+// let min1 = products[0];
+// let min2 = products[0].price / products[0].sold;
+
+// for (let i = 0; i < products.length; i++) {
+//   const ratio = products[i].price / products[i].sold;
+//   if (ratio < min2) {
+//     min2 = ratio;
+//     min1 = products[i];
+//   }
+// }
+// console.log(min1);
+
 // 21.books = [{title: "Монгол түүх", pages: 120, rating: 4.5}, {title: "Газар зүй", pages: 150, rating: 4.8}, {title: "Улс төр", pages: 200, rating: 4.2}]
 // Rating * pages дундаж хамгийн их номыг ол.
+// const books = [
+//   { title: "Монгол түүх", pages: 120, rating: 4.5 },
+//   { title: "Газар зүй", pages: 150, rating: 4.8 },
+//   { title: "Улс төр", pages: 200, rating: 4.2 },
+// ];
+// let max = books[0];
+// let max2 = books[0].pages * books[0].rating;
+
+// for (let i = 0; i < books.length; i++) {
+//   const max3 = books[i].pages * books[i].rating;
+//   if (max3 > max2) {
+//     max2 = max3;
+//     max = books[i];
+//   }
+// }
+// console.log(max);
 
 // 22.students = [{name: "Бат", math: 70, english: 80, science: 90}, {name: "Сара", math: 60, english: 85, science: 95}, {name: "Наран", math: 100, english: 90, science: 80}]
 // Хамгийн их оноотой subject-тай оюутны нэрийг ол.
